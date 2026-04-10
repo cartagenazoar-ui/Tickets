@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subscription Access Control</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+
+    <h1>Subscription Access Control</h1>
+
+    <label for="isPaid">
+        <input type="checkbox" id="isPaid">
+        Have you paid?
+    </label>
+
+    <label for="plan">Select your plan:</label>
+    <select id="plan">
+        <option value="basic">Basic</option>
+        <option value="premium">Premium</option>
+    </select>
+
+    <button type="button" onclick="checkAccess()">Check Access</button>
+
+    <p id="accessLevel"></p>
+
+    <script src="js/logic5.js"></script>
+
+</body>
+</html>

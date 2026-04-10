@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+    <form action="">
+        <h1>Delivery Pickup</h1>
+        <label for="totalWeigth">Enter the weight of the product</label>
+        <input type="number" id="totalWeigth" placeholder="Kg">
+
+        <label for="isInternational">Is your shipping international?</label>
+        <select name="international" id="isInternational">
+            <option value="true">Yes</option>
+            <option value="false">No</option>
+        </select>
+
+        <label for="isUrgent">Is your shipping urgent?</label>
+        <select name="urgent" id="isUrgent">
+            <option value="true">Yes</option>
+            <option value="false">No</option>
+        </select>
+
+        <button type="button" onclick="shippingCost()">Calculate</button>
+
+        <p id="shippingCost"></p>
+    </form>
+
+    <script src="js/logic4.js"></script>
+
+</body>
+</html>
